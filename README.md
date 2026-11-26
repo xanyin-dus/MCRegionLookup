@@ -20,6 +20,4 @@ Gradle Wrapper 位于仓库根目录。可分别构建模组：
 .\gradlew.bat -p mods\oxycarbide-sidebar-bridge build
 ```
 
-构建产物分别位于各模组目录下的 `build/libs/`。
 
-服务器配置示例含有特定服务器名称、菜单和玩法规则，不属于通用模组代码，未纳入公开项目；本地副本保存在 Git 忽略的 `.local/server-configs/`。
