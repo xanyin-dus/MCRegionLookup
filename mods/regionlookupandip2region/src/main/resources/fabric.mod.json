@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "regionlookupandip2region",
+	"version": "${version}",
+	"name": "IP Region Chat",
+	"description": "Opt-in chat formatting with IP-derived region and server time.",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/regionlookupandip2region/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.xxx.ipregionplaceholder.RegionLookupAndip2region"
+		]
+	},
+	"mixins": [
+		"regionlookupandip2region.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
